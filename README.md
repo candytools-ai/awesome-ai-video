@@ -16,6 +16,9 @@ A featured list of cutting-edge AI video generation and editing tools that are t
 - [Pixverse](https://pixverse.ai/) - AI tool capable of creating imaginative high-quality videos from text descriptions and bringing static images to life with realistic motion effects.
 - [Magi-1.video](https://magi-1.video/) - Innovative AI video generation platform with unique features for transforming text descriptions into detailed video content with advanced narrative capabilities.
 
+- [Genjutsu AI](https://genjutsuaimaker.com/) - Animates authorized photos using templates for dance clips, group scenes, and skits. The template shows which portraits and lengths it supports.
+- [RapVideoLab](https://rapvideolab.com/) - Builds a short rap video from a topic or lyrics, generating the vocals and beat and supporting solo, duo, and battle formats.
+
 ## Contributing
 
 Contributions to this list are welcome! Please submit a pull request or open an issue to suggest additions or improvements. If you know of an AI video tool that should be included in this list, please feel free to open an issue with details about the tool.
