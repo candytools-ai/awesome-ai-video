@@ -14,7 +14,7 @@ A featured list of cutting-edge AI video generation and editing tools that are t
 - [Vidu](https://vidu.com/) - AI-powered video generation tool with various customization options for creative flexibility.
 - [Seedance](https://seed.bytedance.com/seedance/) - Platform with sophisticated motion and dance generation capabilities, creating realistic dance and movement sequences with precise choreography control.
 - [Pixverse](https://pixverse.ai/) - AI tool capable of creating imaginative high-quality videos from text descriptions and bringing static images to life with realistic motion effects.
-- [Magi-1.video](https://magi-1.video/) - Innovative AI video generation platform with unique features for transforming text descriptions into detailed video content with advanced narrative capabilities.
+- [Grok Video](https://grokvideo.app/) - Browser-based AI text-to-video and image-to-video studio featuring Grok Imagine Video 1.5 and MAGI-2 (up to 1080p with native synchronized audio), pay-as-you-go non-expiring credit packs with no forced subscription, automatic refunds on failed jobs, and strict SFW compliance.
 
 ## Contributing
 
