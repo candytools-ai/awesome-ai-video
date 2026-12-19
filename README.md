@@ -15,6 +15,7 @@ A featured list of cutting-edge AI video generation and editing tools that are t
 - [Seedance](https://seed.bytedance.com/seedance/) - Platform with sophisticated motion and dance generation capabilities, creating realistic dance and movement sequences with precise choreography control.
 - [Pixverse](https://pixverse.ai/) - AI tool capable of creating imaginative high-quality videos from text descriptions and bringing static images to life with realistic motion effects.
 - [Magi-1.video](https://magi-1.video/) - Innovative AI video generation platform with unique features for transforming text descriptions into detailed video content with advanced narrative capabilities.
+- [ActLike AI](https://actlikeai.video/) - Browser-based video-to-video AI swap studio supporting full-body character motion transfer, face swap, outfit swap, hairstyle swap, car swap, and product swap from reference photos while preserving original camera movement and audio, with one-time credit packs and a free local browser video editor.
 
 ## Contributing
 
